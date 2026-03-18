@@ -97,7 +97,7 @@
 		<div class="card">
 			<h2>1. Build and Visualize the Graph</h2>
 			<label for="kmer-size">k-mer size (k):</label>
-			<input type="number" id="kmer-size" value="3" min="2" max="32" />
+			<input type="number" id="kmer-size" value="4" min="2" max="32" />
 
 			<label for="db-sequences">Input Sequences (one per line):</label>
 			<textarea id="db-sequences" rows="5">
@@ -119,7 +119,7 @@ TTAGCTAGCTA</textarea
 		<div class="card">
 			<h2>2. Search the Graph</h2>
 			<label for="search-query">Search Query Sequence:</label>
-			<input type="text" id="search-query" placeholder="e.g., TACGAT" />
+			<input type="text" id="search-query" value="ATCGTT" />
 
 			<button onclick="searchGraph()">Search</button>
 			<div
